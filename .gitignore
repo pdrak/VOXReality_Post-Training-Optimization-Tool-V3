@@ -1,0 +1,10 @@
+.vscode/
+__pycache__/
+mlruns/
+*.npy
+*.pt
+preprocessor_config.json
+special_tokens_map.json
+tokenizer.json
+tokenizer_config.json
+vocab.txt

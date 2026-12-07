@@ -1,0 +1,4 @@
+json_file: C:\\Users\\petros.drakoulis\\Git\\post-training-optimization-tool-v3\\validation\\vqa_data.json
+image_dir: C:\\Users\\petros.drakoulis\\Git\\post-training-optimization-tool-v3\\validation\\images
+max_question_length: 4
+max_answer_length: 169
